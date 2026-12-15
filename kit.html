@@ -1,0 +1,25 @@
+<!doctype html><html lang="es"><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0f1f1b;--bone:#f4f2ee;--mute:#8a948f;--line:#ffffff1a;--acc:#2f8f6c}
+*{box-sizing:border-box;margin:0}body{background:#888;font-family:"Inter Tight";color:var(--bone)}
+.mk{display:block}
+#perfil{width:1080px;height:1080px;background:var(--ink);display:grid;place-items:center}
+#perfil .mk{width:470px;height:470px;color:var(--bone)}
+#portada{width:1640px;height:624px;position:relative;overflow:hidden;background:var(--ink)}
+#portada .g{position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:82px 78px;background-position:-1px -1px;opacity:.5;mask-image:radial-gradient(70% 90% at 50% 40%,#000 20%,transparent 80%)}
+#portada .t{position:absolute;left:0;right:0;top:132px;text-align:center}
+#portada .eb{font-size:22px;letter-spacing:.42em;font-weight:500;color:var(--mute)}
+#portada h1{font-size:96px;font-weight:400;letter-spacing:-.035em;line-height:1;margin-top:30px}
+#portada p{font-size:28px;font-weight:400;margin-top:26px;color:#b9c2bd;letter-spacing:.01em}
+.lg{display:inline-flex;align-items:center;gap:56px;padding:80px 90px;color:var(--bone);background:var(--ink)}
+.lg .mk{width:150px;height:150px}.lg span{font-size:132px;letter-spacing:.2em;font-weight:500;margin-right:-.2em}
+#lh{background:var(--bone);color:var(--ink)}
+#post{width:1080px;height:1350px;background:var(--ink);position:relative;padding:110px 100px;display:flex;flex-direction:column}
+</style>
+<svg width="0" height="0" style="position:absolute"><symbol id="m" viewBox="0 0 100 100"><path fill="currentColor" fill-rule="evenodd" d="M4 4h92v92H4zM35 96V54a15 15 0 0 1 30 0v42z"/></symbol></svg>
+<div id="perfil"><svg class="mk"><use href="#m"/></svg></div>
+<div id="portada"><div class="g"></div><div class="t"><div class="eb">ARKHÉ</div><h1>El principio de todo.</h1><p>Software · Automatización · Inteligencia artificial</p></div></div>
+<div class="lg" id="lv"><svg class="mk"><use href="#m"/></svg><span>ARKHÉ</span></div><br>
+<div class="lg" id="lh"><svg class="mk"><use href="#m"/></svg><span>ARKHÉ</span></div>
+</html>

@@ -1,0 +1,3 @@
+// node grid.js salida.png cols img1 img2 ...
+const P=require('puppeteer-core'),fs=require('fs');(async()=>{const [o,c,...f]=process.argv.slice(2);const b=await P.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});const g=await b.newPage();await g.setViewport({width:1650,height:800});
+await g.setContent(`<body style="margin:0;display:grid;grid-template-columns:repeat(${c},1fr);gap:6px;background:#fff">`+f.map(x=>`<img style="width:100%;display:block" src="data:image/png;base64,${fs.readFileSync(x).toString('base64')}">`).join(''));await g.screenshot({path:o,fullPage:true});await b.close()})()

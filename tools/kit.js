@@ -1,0 +1,3 @@
+const P=require('puppeteer-core'),path=require('path');(async()=>{const b=await P.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});const g=await b.newPage();await g.setViewport({width:1700,height:1800});
+await g.goto(require('url').pathToFileURL(path.resolve(__dirname,'../kit.html')).href,{waitUntil:'networkidle0'});await g.evaluate(()=>document.fonts.ready);
+for(const [id,f] of [['perfil','perfil'],['portada','portada'],['lv','logo-oscuro'],['lh','logo-claro']])await (await g.$('#'+id)).screenshot({path:path.resolve(__dirname,`../img/${f}.png`)});await b.close()})()

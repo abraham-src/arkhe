@@ -1,0 +1,1 @@
+{"name":"arkhe-tools","version":"1.0.0","private":true,"description":"Generadores de identidad, publicaciones y reels de Arkhé","dependencies":{"ffmpeg-static":"^5.3.0","puppeteer-core":"^23.11.1"}}

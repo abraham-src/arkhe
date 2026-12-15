@@ -1,0 +1,6 @@
+node_modules/
+frames/
+reels/frames/
+*.wav
+publicaciones.md
+.env
