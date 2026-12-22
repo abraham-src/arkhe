@@ -4,163 +4,142 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Portafolio · Abraham Torres · Arkhé</title>
-<meta name="description" content="Portafolio de Abraham Torres (Arkhé): páginas web, agendas en línea, menús con pedidos por WhatsApp y software a la medida. Español e inglés.">
+<meta name="description" content="Portafolio de Abraham Torres (Arkhé): páginas web y sistemas a la medida para empresas de cualquier industria. Español e inglés.">
 <meta property="og:title" content="Portafolio · Abraham Torres · Arkhé">
-<meta property="og:description" content="Websites, booking & ordering systems and custom software · ES / EN">
+<meta property="og:description" content="Websites and custom systems for companies in any industry · ES / EN">
 <meta property="og:image" content="https://abraham-src.github.io/arkhe/portafolio/img/og.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%230f1f1b' fill-rule='evenodd' d='M4 4h92v92H4zM35 96V54a15 15 0 0 1 30 0v42z'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#0f1f1b;--bone:#f4f2ee;--mute:#6b7570;--acc:#2f8f6c;--acc2:#37a47c;--sol:#7fd1ae;--line:#e2e0da}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:"Inter Tight",system-ui,sans-serif;background:var(--bone);color:var(--ink);-webkit-font-smoothing:antialiased}
-a{color:inherit}
-.w{max-width:1160px;margin:0 auto;padding:0 28px}
-nav{position:sticky;top:0;z-index:20;background:#0f1f1bf2;backdrop-filter:blur(10px);color:var(--bone)}
-nav .w{display:flex;align-items:center;gap:22px;height:64px}
-.lg{display:flex;align-items:center;gap:10px;font-weight:600;letter-spacing:.3em;font-size:14px;text-decoration:none}.lg svg{width:24px;height:24px}
-nav .lk{margin-left:auto;display:flex;gap:22px;font-size:14px}nav .lk a{text-decoration:none;opacity:.8}nav .lk a:hover{opacity:1}
-.lang{display:flex;border:1px solid #ffffff33;border-radius:20px;overflow:hidden}.lang button{border:0;background:none;color:#ffffff99;font:600 12px "Inter Tight";padding:6px 11px;cursor:pointer}.lang button.on{background:var(--bone);color:var(--ink)}
-header{background:var(--ink);color:var(--bone);position:relative;overflow:hidden;padding:90px 0 110px}
-header:before{content:"";position:absolute;inset:-30% -10% auto auto;width:900px;height:900px;background:radial-gradient(closest-side,#2f8f6c55,transparent);pointer-events:none}
-header .w{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
-.kick{font-size:13px;letter-spacing:.3em;color:var(--sol);font-weight:600}
-h1{font-size:clamp(40px,5.4vw,68px);line-height:1.02;letter-spacing:-.045em;font-weight:500;margin-top:20px}
-h1 em{font-style:normal;color:var(--sol)}
-header p.l{font-size:19px;line-height:1.55;color:#c3ccc8;margin-top:24px;max-width:560px}
-.cta{display:flex;gap:12px;margin-top:34px;flex-wrap:wrap}
-.b{display:inline-flex;align-items:center;gap:8px;padding:15px 24px;border-radius:12px;font-weight:600;font-size:15px;text-decoration:none;transition:.2s}
-.b1{background:var(--acc);color:#fff}.b1:hover{background:var(--acc2)}.b2{border:1px solid #ffffff40;color:var(--bone)}.b2:hover{background:#ffffff12}
-.facts{display:flex;gap:30px;margin-top:44px;flex-wrap:wrap}.facts div{font-size:14px;color:#9fb0a9}.facts b{display:block;font-size:22px;color:var(--bone);font-weight:600}
-.hero-ph{position:relative;height:520px}
-.ph{position:absolute;width:250px;border-radius:38px;background:#050b09;padding:9px;box-shadow:0 40px 80px -20px #000c}
-.ph img{width:100%;border-radius:30px;display:block}
-.ph.a{left:6%;top:30px;transform:rotate(-6deg)}.ph.b{right:4%;top:0;transform:rotate(5deg);z-index:2}
-section{padding:96px 0}
-.sh{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:44px;flex-wrap:wrap}
-h2{font-size:clamp(32px,3.6vw,46px);letter-spacing:-.04em;font-weight:500;line-height:1.05;max-width:680px}
+:root{--bg:#060809;--tx:#eef1ef;--mute:#8b9691;--dim:#5d6863;--line:#ffffff14;--line2:#ffffff24;--acc:#37a47c;--sol:#7fd1ae}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:"Inter Tight",system-ui,sans-serif;background:var(--bg);color:var(--tx);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.w{max-width:1220px;margin:0 auto;padding:0 28px}
+.fx{position:fixed;inset:0;z-index:0;pointer-events:none}
+.fx i{position:absolute;border-radius:50%;filter:blur(100px);opacity:.45;animation:fl 26s ease-in-out infinite alternate}
+.fx i:nth-child(1){width:700px;height:700px;left:-220px;top:-220px;background:#2f8f6c55}.fx i:nth-child(2){width:560px;height:560px;right:-200px;top:40vh;background:#1d3d5a44;animation-duration:32s}
+@keyframes fl{to{transform:translate(90px,70px) scale(1.15)}}
+.fx:after{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff06 1px,transparent 1px),linear-gradient(90deg,#ffffff06 1px,transparent 1px);background-size:72px 72px;mask-image:radial-gradient(70% 55% at 50% 15%,#000,transparent)}
+nav,main,footer{position:relative;z-index:2}
+nav{position:sticky;top:0;z-index:30;backdrop-filter:blur(16px);background:#060809cc;border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;gap:24px;height:66px}
+.lg{display:flex;align-items:center;gap:10px;font-weight:600;letter-spacing:.3em;font-size:14px}.lg svg{width:22px;height:22px}
+nav .lk{margin-left:auto;display:flex;gap:24px;font-size:14px;color:var(--mute)}nav .lk a:hover{color:var(--tx)}
+.lang{display:flex;border:1px solid var(--line2);border-radius:20px;overflow:hidden}.lang button{border:0;background:none;color:var(--mute);font:700 11px "Inter Tight";padding:6px 10px;cursor:pointer}.lang button.on{background:var(--tx);color:var(--bg)}
+.bt{display:inline-flex;align-items:center;gap:8px;border-radius:11px;padding:14px 22px;font-weight:600;font-size:14px;transition:.2s;border:1px solid transparent}
+.bt.p{background:var(--acc);color:#fff;box-shadow:0 10px 30px -10px #37a47ccc}.bt.p:hover{filter:brightness(1.12)}.bt.g{border-color:var(--line2);background:#ffffff0a}.bt.g:hover{background:#ffffff16}
+header{padding:110px 0 90px}
+.kick{display:inline-flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.26em;color:var(--sol);font-weight:600;text-transform:uppercase}.kick:before{content:"";width:26px;height:1px;background:var(--sol)}
+h1{font-size:clamp(44px,6.4vw,92px);line-height:.96;letter-spacing:-.055em;font-weight:500;margin-top:24px;max-width:1000px}
+h1 em{font-style:normal;background:linear-gradient(100deg,var(--tx) 10%,var(--sol));-webkit-background-clip:text;background-clip:text;color:transparent}
+header p{font-size:19px;line-height:1.6;color:var(--mute);max-width:640px;margin-top:28px}
+.ct{display:flex;gap:12px;margin-top:36px;flex-wrap:wrap}
+.facts{display:flex;gap:44px;margin-top:64px;padding-top:30px;border-top:1px solid var(--line);flex-wrap:wrap}.facts b{display:block;font-size:30px;font-weight:500;letter-spacing:-.03em}.facts span{color:var(--mute);font-size:14px}
+section{padding:90px 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:40px}
+h2{font-size:clamp(32px,4vw,54px);letter-spacing:-.05em;font-weight:500;line-height:1;max-width:720px}
 .sh p{color:var(--mute);max-width:420px;line-height:1.6}
-.note{display:inline-block;margin-top:14px;font-size:13px;background:#e7efe9;color:#1f6b50;padding:7px 12px;border-radius:20px}
-.fx{display:grid;grid-template-columns:1fr 1fr;gap:28px;background:#fff;border:1px solid var(--line);border-radius:28px;padding:28px;margin-bottom:26px;align-items:center}
-.fx:nth-child(even) .sc{order:2}
-.sc{background:linear-gradient(140deg,#0f1f1b,#1d3a31);border-radius:20px;height:440px;position:relative;overflow:hidden;display:flex;justify-content:center;align-items:center;gap:18px}
-.sc .ph{position:relative;width:200px;padding:7px;border-radius:32px}.sc .ph img{border-radius:26px}.sc .ph:nth-child(2){transform:translateY(30px)}
-.sc .dk{position:absolute;inset:34px 34px auto;border-radius:12px;overflow:hidden;box-shadow:0 30px 60px -20px #000c}.sc .dk img{width:100%;display:block}
-.sc .dk+.ph{position:absolute;right:30px;bottom:-60px;width:170px}
-.tx{padding:10px 18px}
-.tg{font-size:12px;letter-spacing:.2em;color:var(--acc);font-weight:700}
-.tx h3{font-size:30px;letter-spacing:-.03em;font-weight:600;margin:12px 0}
-.tx p{color:#46514c;line-height:1.65}
-.tx ul{list-style:none;margin:18px 0;display:grid;gap:8px}.tx li{padding-left:24px;position:relative;font-size:15px}.tx li:before{content:"✓";position:absolute;left:0;color:var(--acc);font-weight:700}
-.stk{display:flex;gap:6px;flex-wrap:wrap;margin:16px 0 22px}.stk span{font-size:12px;border:1px solid var(--line);border-radius:20px;padding:5px 10px;color:var(--mute)}
-.b3{background:var(--ink);color:#fff}.b3:hover{background:#1d3a31}.b4{border:1px solid var(--line)}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.card{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;text-decoration:none;transition:.25s;display:block}
-.card:hover{transform:translateY(-4px);box-shadow:0 24px 40px -24px #0f1f1b55}
-.card .im{height:300px;overflow:hidden;background:#eee}.card img{width:100%;display:block}
-.card div.t{padding:14px 16px}.card b{display:block;font-size:16px}.card small{color:var(--mute);font-size:13px}
-.dark{background:var(--ink);color:var(--bone)}.dark .sh p{color:#9fb0a9}
-.sv{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.sv div{border:1px solid #ffffff1f;border-radius:20px;padding:26px}
-.sv i{font-style:normal;font-size:13px;color:var(--sol);letter-spacing:.2em;font-weight:600}.sv h4{font-size:21px;margin:14px 0 10px;letter-spacing:-.02em;font-weight:600}.sv p{color:#a9b7b1;font-size:15px;line-height:1.6}
-.pr{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
-.pr div{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px}.pr b{display:block;font-size:18px;margin:10px 0 8px}.pr p{color:#46514c;font-size:15px;line-height:1.55}
-.pr div:before{counter-increment:s;content:"0" counter(s);font-size:13px;color:var(--acc);font-weight:700;letter-spacing:.1em}
-.me{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
-.me p{line-height:1.7;color:#46514c;margin-bottom:14px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{background:#fff;border:1px solid var(--line);border-radius:20px;padding:8px 14px;font-size:14px}
-.end{background:var(--acc);color:#fff;text-align:center;padding:90px 0}
-.end h2{margin:0 auto}.end p{margin:18px auto 0;max-width:560px;line-height:1.6;opacity:.9}.end .cta{justify-content:center}.end .b{background:#fff;color:var(--ink)}
-footer{background:var(--ink);color:#8fa19a;font-size:13px;text-align:center;padding:28px;line-height:1.7}
-@media(max-width:900px){header .w,.fx,.me{grid-template-columns:1fr}.hero-ph{height:420px}.fx:nth-child(even) .sc{order:0}.grid,.sv,.pr{grid-template-columns:1fr 1fr}nav .lk{display:none}.lang{margin-left:auto}.sc{height:380px}}
-@media(max-width:560px){.grid,.sv,.pr{grid-template-columns:1fr}.ph{width:190px}.card .im{height:260px}}
-.rv{opacity:0;transform:translateY(24px);transition:.7s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+.note{display:inline-block;margin-top:16px;font-size:13px;color:var(--mute);border:1px solid var(--line2);padding:7px 12px;border-radius:20px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.card{display:block;border:1px solid var(--line);border-radius:24px;overflow:hidden;background:linear-gradient(170deg,#ffffff09,#ffffff02);transition:.35s;position:relative}
+.card:hover{border-color:var(--line2);transform:translateY(-4px);box-shadow:0 40px 80px -40px #000}
+.card .im{aspect-ratio:16/9;overflow:hidden;border-bottom:1px solid var(--line)}.card img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:.6s}.card:hover img{transform:scale(1.03)}
+.card .tx{padding:22px 24px 24px;display:flex;justify-content:space-between;gap:16px;align-items:end}
+.card small{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--c,var(--sol));font-weight:700}
+.card h3{font-size:24px;letter-spacing:-.03em;font-weight:600;margin:8px 0 6px}.card p{color:var(--mute);font-size:14px;line-height:1.55}
+.card .ar{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line2);display:grid;place-items:center;transition:.3s}.card:hover .ar{background:var(--tx);color:var(--bg)}
+.dash{display:grid;grid-template-columns:1.3fr 1fr;gap:20px;align-items:start}.dash .stk{display:grid;gap:20px}
+.shot{border:1px solid var(--line);border-radius:22px;overflow:hidden;background:#0b0f11}.shot img{width:100%;display:block}
+.shot figcaption{padding:14px 18px;font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
+.sv{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.sv>div{border:1px solid var(--line);border-radius:20px;padding:26px;background:linear-gradient(170deg,#ffffff09,#ffffff02)}
+.sv i{font-style:normal;font-size:12px;color:var(--sol);letter-spacing:.2em;font-weight:700}.sv h4{font-size:20px;margin:16px 0 10px;letter-spacing:-.02em;font-weight:600}.sv p{color:var(--mute);font-size:15px;line-height:1.6}
+.pr{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s}.pr>div{border-top:1px solid var(--line2);padding-top:22px}.pr>div:before{counter-increment:s;content:"0" counter(s);font-size:12px;color:var(--sol);font-weight:700;letter-spacing:.15em}
+.pr b{display:block;font-size:19px;margin:12px 0 8px;font-weight:600}.pr p{color:var(--mute);font-size:15px;line-height:1.55}
+.me{display:grid;grid-template-columns:1fr 1.2fr;gap:50px}.me p{color:var(--mute);line-height:1.75;margin-bottom:14px;font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.chips span{border:1px solid var(--line2);border-radius:20px;padding:8px 14px;font-size:13px;color:var(--tx);background:#ffffff06}
+.end .bx{border:1px solid var(--line2);border-radius:32px;padding:80px 40px;text-align:center;background:radial-gradient(60% 120% at 50% 0%,#37a47c40,transparent 70%),#0a0e10}
+.end h2{margin:0 auto}.end p{color:var(--mute);max-width:560px;margin:18px auto 0;line-height:1.6}.end .ct{justify-content:center}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--dim);font-size:13px}footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+@media(max-width:900px){.grid,.dash,.me{grid-template-columns:1fr}.sv,.pr{grid-template-columns:1fr 1fr}nav .lk{display:none}.lang{margin-left:auto}}
+@media(max-width:560px){.sv,.pr{grid-template-columns:1fr}header{padding-top:70px}.facts{gap:26px}}
 </style>
 </head>
 <body>
+<div class="fx"><i></i><i></i></div>
 <nav><div class="w"><a class="lg" href="../"><svg viewBox="0 0 100 100"><path fill="currentColor" fill-rule="evenodd" d="M4 4h92v92H4zM35 96V54a15 15 0 0 1 30 0v42z"/></svg>ARKHÉ</a>
- <div class="lk"><a href="#work" data-en="Work">Proyectos</a><a href="#services" data-en="Services">Servicios</a><a href="#process" data-en="Process">Proceso</a><a href="#about" data-en="About">Sobre mí</a></div>
+ <div class="lk"><a href="#work" data-en="Solutions">Soluciones</a><a href="#services" data-en="Services">Servicios</a><a href="#process" data-en="Process">Proceso</a><a href="#about" data-en="About">Sobre mí</a></div>
  <div class="lang"><button data-l="es">ES</button><button data-l="en">EN</button></div></div></nav>
-
+<main>
 <header><div class="w">
- <div><div class="kick" data-en="ABRAHAM TORRES · FOUNDER OF ARKHÉ">ABRAHAM TORRES · FUNDADOR DE ARKHÉ</div>
-  <h1 data-en="Websites and systems that bring you <em>customers</em>, not just visits.">Páginas y sistemas que te traen <em>clientes</em>, no solo visitas.</h1>
-  <p class="l" data-en="I build fast, mobile-first websites, booking and ordering systems, and custom software for small and mid-size businesses, connected to WhatsApp, Google and the tools you already use. Spanish & English.">Desarrollo páginas web rápidas y pensadas para celular, sistemas de citas y pedidos, y software a la medida para negocios y empresas, conectados a WhatsApp, Google y las herramientas que ya usas. Español e inglés.</p>
-  <div class="cta"><a class="b b1" href="#work" data-en="See live projects →">Ver proyectos en vivo →</a><a class="b b2" href="https://wa.me/525561186521?text=Hola%20Abraham%2C%20vi%20tu%20portafolio" target="_blank" rel="noopener" data-en="Message me on WhatsApp">Escríbeme por WhatsApp</a></div>
-  <div class="facts"><div><b>11</b><span data-en="live demos">demos en vivo</span></div><div><b>ES / EN</b><span data-en="bilingual">bilingüe</span></div><div><b>100%</b><span data-en="mobile-first">pensado en celular</span></div></div></div>
- <div class="hero-ph"><div class="ph a"><img src="img/menu-m.jpg" alt=""></div><div class="ph b"><img src="img/agenda-m2.jpg" data-img-en="img/agenda-m2-en.jpg" alt=""></div></div>
+ <div class="kick rv" data-en="Abraham Torres · Founder of Arkhé">Abraham Torres · Fundador de Arkhé</div>
+ <h1 class="rv" data-en="Websites and systems built for <em>how your company operates</em>.">Páginas y sistemas hechos para <em>cómo opera tu empresa</em>.</h1>
+ <p class="rv" data-en="I design and build the website your customers see and the system your team uses: bookings, orders, memberships, inventory, CRM and automation, for any industry. In Spanish and English.">Diseño y desarrollo la página que ven tus clientes y el sistema que usa tu equipo: citas, pedidos, membresías, inventario, CRM y automatización, para cualquier industria. En español e inglés.</p>
+ <div class="ct rv"><a class="bt p" href="#work" data-en="Explore the solutions →">Explorar soluciones →</a><a class="bt g" href="https://wa.me/525561186521?text=Hola%20Abraham%2C%20vi%20tu%20portafolio%20y%20tengo%20un%20proyecto" target="_blank" rel="noopener" data-en="Start a project">Iniciar un proyecto</a></div>
+ <div class="facts rv"><div><b>8</b><span data-en="industry solutions">soluciones por industria</span></div><div><b>16</b><span data-en="working views (client + dashboard)">vistas funcionales (cliente + panel)</span></div><div><b>ES / EN</b><span data-en="bilingual by default">bilingüe de origen</span></div></div>
 </div></header>
 
-<section id="work"><div class="w">
- <div class="sh rv"><div><h2 data-en="Featured projects">Proyectos destacados</h2><span class="note" data-en="Demo projects with fictional businesses, built to show real features. Try them live.">Proyectos de demostración con negocios ficticios, hechos para mostrar funciones reales. Pruébalos en vivo.</span></div>
-  <p data-en="Each project is a working product, not a mockup: open it on your phone and use it like a real customer would.">Cada proyecto funciona de verdad, no es una imagen: ábrelo en tu celular y úsalo como lo haría un cliente.</p></div>
-
- <div class="fx rv"><div class="sc"><div class="ph"><img src="img/agenda-m2.jpg" data-img-en="img/agenda-m2-en.jpg" alt=""></div><div class="ph"><img src="img/agenda-m3.jpg" data-img-en="img/agenda-m3-en.jpg" alt=""></div></div>
-  <div class="tx"><div class="tg" data-en="WEB APP · BOOKINGS">APP WEB · CITAS</div><h3 data-en="Online booking system">Agenda de citas en línea</h3>
-   <p data-en="Customers pick a service, day and time from their phone; the business gets the booking on WhatsApp and sees its whole day in a dashboard. Ideal for barbershops, salons, clinics and studios.">El cliente elige servicio, día y hora desde su celular; el negocio recibe la cita por WhatsApp y ve todo su día en un panel. Ideal para barberías, salones, consultorios y estudios.</p>
-   <ul><li data-en="Real-time availability and blocked slots">Horarios disponibles y ocupados en tiempo real</li><li data-en="WhatsApp confirmation + add to Google Calendar">Confirmación por WhatsApp y botón para Google Calendar</li><li data-en="Business dashboard with daily KPIs">Panel del negocio con indicadores del día</li><li data-en="Bilingual interface (ES/EN)">Interfaz bilingüe (ES/EN)</li></ul>
-   <div class="stk"><span>JavaScript</span><span>HTML5</span><span>CSS3</span><span>i18n</span><span>WhatsApp API</span></div>
-   <a class="b b3" href="../demos/agenda/" target="_blank" data-en="Try the live demo →">Probar la demo →</a></div></div>
-
- <div class="fx rv"><div class="sc"><div class="ph"><img src="img/menu-m.jpg" alt=""></div><div class="ph"><img src="img/menu-m2.jpg" alt=""></div></div>
-  <div class="tx"><div class="tg" data-en="WEB APP · ORDERS">APP WEB · PEDIDOS</div><h3 data-en="Digital menu with WhatsApp ordering">Menú digital con pedidos por WhatsApp</h3>
-   <p data-en="A restaurant menu where customers build their order and send it, already itemized and totaled, to the restaurant's WhatsApp. No delivery-app commissions.">Un menú donde el cliente arma su pedido y lo envía, ya desglosado y con total, al WhatsApp del restaurante. Sin comisiones de apps de reparto.</p>
-   <ul><li data-en="Cart with quantities and live total">Carrito con cantidades y total en vivo</li><li data-en="Pickup or delivery, customer details">Para recoger o a domicilio, con datos del cliente</li><li data-en="Order arrives formatted on WhatsApp">El pedido llega ordenado a WhatsApp</li><li data-en="QR-ready for tables and flyers">Listo para código QR en mesas y volantes</li></ul>
-   <div class="stk"><span>JavaScript</span><span>HTML5</span><span>CSS3</span><span>UX mobile</span></div>
-   <a class="b b3" href="../demos/menu/" target="_blank" data-en="Try the live demo →">Probar la demo →</a></div></div>
-
- <div class="fx rv"><div class="sc"><div class="dk"><img src="img/arkhe-d.jpg" alt=""></div><div class="ph"><img src="img/arkhe-m.jpg" alt=""></div></div>
-  <div class="tx"><div class="tg" data-en="CORPORATE WEBSITE">SITIO CORPORATIVO</div><h3 data-en="Arkhé: software company website">Arkhé: sitio de empresa de software</h3>
-   <p data-en="My own company's website: brand identity, services, interactive project previews, scroll animations and a WhatsApp-first contact flow. Fast, lightweight and SEO-ready.">El sitio de mi propia empresa: identidad de marca, servicios, vistas previas interactivas de proyectos, animaciones al hacer scroll y contacto directo por WhatsApp. Rápido, ligero y con SEO básico.</p>
-   <ul><li data-en="Brand identity and logo system">Identidad de marca y logotipo</li><li data-en="Animations and interactive previews">Animaciones y vistas previas interactivas</li><li data-en="Open Graph, favicon and SEO basics">Open Graph, favicon y SEO básico</li></ul>
-   <div class="stk"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>GitHub Pages</span></div>
-   <a class="b b3" href="../" target="_blank" data-en="Visit the site →">Ver el sitio →</a></div></div>
-
- <div class="sh rv" style="margin-top:80px"><div><h2 data-en="Landing pages for 8 industries">Landing pages para 8 giros</h2></div>
-  <p data-en="One fast, conversion-focused landing page per industry: services, prices, map, hours and a WhatsApp button on every screen.">Una página rápida y enfocada en vender para cada giro: servicios, precios, mapa, horario y botón de WhatsApp en cada pantalla.</p></div>
- <div class="grid rv" id="lp"></div>
+<section id="work" style="padding-top:20px"><div class="w">
+ <div class="sh rv"><div><h2 data-en="Solutions by industry">Soluciones por industria</h2><span class="note" data-en="Interactive demo templates with fictional brands and data.">Plantillas de demostración interactivas con marcas y datos ficticios.</span></div>
+  <p data-en="Each solution combines a website and a working system. Open one, use it as a customer, then switch to the dashboard.">Cada solución combina una página web y un sistema funcional. Ábrela, úsala como cliente y luego cambia al panel.</p></div>
+ <div class="grid" id="sol"></div>
 </div></section>
 
-<section class="dark" id="services"><div class="w">
- <div class="sh rv"><h2 data-en="What I can build for you">Lo que puedo construir para ti</h2><p data-en="From a one-page site to a custom system. I start with what brings you results fastest.">Desde una página de una sección hasta un sistema a la medida. Empiezo por lo que te da resultados más rápido.</p></div>
+<section style="padding-top:10px"><div class="w">
+ <div class="sh rv"><h2 data-en="Dashboards your team will actually use">Paneles que tu equipo sí va a usar</h2><p data-en="Clear KPIs, real-time status and one-click actions. Built for the people who run the operation.">Indicadores claros, estados en tiempo real y acciones en un clic. Pensados para quien opera el negocio.</p></div>
+ <div class="dash rv"><figure class="shot"><img data-img="sol-restaurante-p" alt=""><figcaption data-en="Restaurant · kitchen board with live orders">Restaurante · tablero de cocina con pedidos en vivo</figcaption></figure>
+  <div class="stk"><figure class="shot"><img data-img="sol-gimnasio-p" alt=""><figcaption data-en="Gym · members, renewals and traffic">Gimnasio · socios, renovaciones y afluencia</figcaption></figure><figure class="shot"><img data-img="sol-retail-p" alt=""><figcaption data-en="Retail · inventory and low-stock alerts">Retail · inventario y alertas de stock</figcaption></figure></div></div>
+</div></section>
+
+<section id="services"><div class="w">
+ <div class="sh rv"><h2 data-en="What I build">Lo que construyo</h2><p data-en="From a high-conversion website to a full internal platform. We start with what brings results fastest.">Desde un sitio que convierte hasta una plataforma interna completa. Empezamos por lo que da resultados más rápido.</p></div>
  <div class="sv rv">
-  <div><i>01</i><h4 data-en="Landing pages & websites">Landing pages y sitios web</h4><p data-en="Mobile-first, fast, with WhatsApp, maps, forms and basic SEO. Spanish, English or both.">Para celular, rápidos, con WhatsApp, mapa, formularios y SEO básico. En español, inglés o ambos.</p></div>
-  <div><i>02</i><h4 data-en="Booking & ordering apps">Apps de citas y pedidos</h4><p data-en="Online booking, digital menus, catalogs and quote forms that send everything to WhatsApp or email.">Agendas en línea, menús digitales, catálogos y cotizadores que mandan todo a WhatsApp o correo.</p></div>
-  <div><i>03</i><h4 data-en="Business systems">Sistemas para negocio</h4><p data-en="Inventory, simple POS, dashboards and internal tools with SQL databases (MySQL / SQL Server).">Inventario, punto de venta sencillo, paneles e herramientas internas con base de datos (MySQL / SQL Server).</p></div>
-  <div><i>04</i><h4 data-en="Automation & AI">Automatización e IA</h4><p data-en="Connect forms, Google Sheets and WhatsApp; automatic reminders and AI-assisted replies.">Conecto formularios, Google Sheets y WhatsApp; recordatorios automáticos y respuestas con IA.</p></div>
+  <div><i>01</i><h4 data-en="Corporate websites">Sitios corporativos</h4><p data-en="Fast, mobile-first and bilingual, with SEO, analytics and lead capture.">Rápidos, para celular y bilingües, con SEO, analítica y captura de prospectos.</p></div>
+  <div><i>02</i><h4 data-en="Web applications">Aplicaciones web</h4><p data-en="Bookings, orders, memberships, catalogs and customer portals.">Citas, pedidos, membresías, catálogos y portales de clientes.</p></div>
+  <div><i>03</i><h4 data-en="Business systems">Sistemas de gestión</h4><p data-en="Inventory, POS, CRM and dashboards backed by SQL databases.">Inventario, punto de venta, CRM y paneles con bases de datos SQL.</p></div>
+  <div><i>04</i><h4 data-en="Automation & AI">Automatización e IA</h4><p data-en="Notifications, WhatsApp and email flows, integrations and AI assistants.">Notificaciones, flujos por WhatsApp y correo, integraciones y asistentes con IA.</p></div>
  </div></div></section>
 
 <section id="process"><div class="w">
- <div class="sh rv"><h2 data-en="How we work">Cómo trabajamos</h2><p data-en="Clear scope, previews from day one and no surprises.">Alcance claro, avances desde el primer día y sin sorpresas.</p></div>
+ <div class="sh rv"><h2 data-en="How we work">Cómo trabajamos</h2><p data-en="Clear scope, visible progress and no surprises.">Alcance claro, avance visible y sin sorpresas.</p></div>
  <div class="pr rv">
-  <div><b data-en="Quick call or chat">Llamada o chat breve</b><p data-en="15 minutes to understand your business and goal.">15 minutos para entender tu negocio y tu objetivo.</p></div>
-  <div><b data-en="Proposal & fixed price">Propuesta y precio fijo</b><p data-en="What's included, delivery date and price, in writing.">Qué incluye, fecha de entrega y precio, por escrito.</p></div>
-  <div><b data-en="Build with live previews">Desarrollo con avances en vivo</b><p data-en="A private link to see progress and request changes.">Un link privado para ver el avance y pedir cambios.</p></div>
-  <div><b data-en="Launch & support">Publicación y soporte</b><p data-en="Go live, hand-off and 30 days of support for fixes.">Se publica, te entrego todo y 30 días de soporte para ajustes.</p></div>
+  <div><b data-en="Discovery">Diagnóstico</b><p data-en="A short call to understand the operation and the goal.">Una llamada breve para entender la operación y el objetivo.</p></div>
+  <div><b data-en="Fixed proposal">Propuesta fija</b><p data-en="Scope, timeline and price in writing before we start.">Alcance, tiempos y precio por escrito antes de empezar.</p></div>
+  <div><b data-en="Build with previews">Desarrollo con avances</b><p data-en="A private link to review progress and request changes.">Un link privado para revisar el avance y pedir cambios.</p></div>
+  <div><b data-en="Launch & support">Lanzamiento y soporte</b><p data-en="Go-live, handover, training and 30 days of support.">Publicación, entrega, capacitación y 30 días de soporte.</p></div>
  </div></div></section>
 
-<section id="about" style="padding-top:0"><div class="w me rv">
- <div><h2 data-en="About me">Sobre mí</h2></div>
- <div><p data-en="I'm Abraham Torres, a programming technician and Computer Systems Engineering student in Mexico, and the founder of Arkhé, a software company for businesses. I can work in Spanish and English (B1) with clients in Latin America and the US.">Soy Abraham Torres, técnico en programación y estudiante de Ingeniería en Sistemas Computacionales en México, y fundador de Arkhé, empresa de software para negocios. Puedo trabajar en español e inglés (B1) con clientes de Latinoamérica y Estados Unidos.</p>
-  <p data-en="I focus on practical results: a site or system your customers actually use, that loads fast on any phone and that you can update without depending on anyone.">Me enfoco en resultados prácticos: una página o sistema que tus clientes sí usen, que cargue rápido en cualquier celular y que puedas actualizar sin depender de nadie.</p>
-  <div class="chips"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Java</span><span>MySQL</span><span>SQL Server</span><span>Git / GitHub</span><span>Responsive</span><span>SEO</span><span>WhatsApp</span><span>IoT</span></div></div>
+<section id="about" style="padding-top:20px"><div class="w me rv">
+ <h2 data-en="About me">Sobre mí</h2>
+ <div><p data-en="I'm Abraham Torres, a programming technician and Computer Systems Engineering student in Mexico, and the founder of Arkhé, a software company for businesses. I can work in Spanish and English (B1) with clients in Latin America and the US.">Soy Abraham Torres, técnico en programación y estudiante de Ingeniería en Sistemas Computacionales en México, y fundador de Arkhé, empresa de desarrollo de software para negocios. Puedo trabajar en español e inglés (B1) con clientes de Latinoamérica y Estados Unidos.</p>
+  <p data-en="My focus is practical: software your customers and your team actually use, that loads fast on any device and that you can grow over time.">Mi enfoque es práctico: software que tus clientes y tu equipo sí usen, que cargue rápido en cualquier dispositivo y que pueda crecer contigo.</p>
+  <div class="chips"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Java</span><span>MySQL</span><span>SQL Server</span><span>Git / GitHub</span><span>Responsive</span><span>SEO</span><span>i18n</span><span>IoT</span></div></div>
 </div></section>
 
-<div class="end"><div class="w"><h2 data-en="Got a project in mind?">¿Tienes un proyecto en mente?</h2>
- <p data-en="Tell me what your business needs and I'll reply with a clear proposal within 24 hours.">Cuéntame qué necesita tu negocio y te respondo con una propuesta clara en menos de 24 horas.</p>
- <div class="cta"><a class="b" href="https://wa.me/525561186521?text=Hola%20Abraham%2C%20vi%20tu%20portafolio%20y%20tengo%20un%20proyecto" target="_blank" rel="noopener" data-en="Message me on WhatsApp">Escríbeme por WhatsApp</a><a class="b" style="background:transparent;color:#fff;border:1px solid #ffffff66" href="../" data-en="Arkhé website">Sitio de Arkhé</a></div></div></div>
-<footer>© 2026 Abraham Torres · Arkhé · Cuautitlán Izcalli, México · <span data-en="Demo projects use fictional businesses.">Los proyectos de demostración usan negocios ficticios.</span></footer>
+<section class="end"><div class="w"><div class="bx rv"><h2 data-en="Let's build yours.">Construyamos el tuyo.</h2>
+ <p data-en="Tell me about your company and what you need. You'll get a clear proposal within 24 hours.">Cuéntame de tu empresa y lo que necesitas. Recibirás una propuesta clara en menos de 24 horas.</p>
+ <div class="ct"><a class="bt p" href="https://wa.me/525561186521?text=Hola%20Abraham%2C%20vi%20tu%20portafolio%20y%20tengo%20un%20proyecto" target="_blank" rel="noopener" data-en="Message me →">Escríbeme →</a><a class="bt g" href="../" data-en="Arkhé website">Sitio de Arkhé</a></div></div></div></section>
+</main>
+<footer><div class="w"><span>© 2026 Abraham Torres · Arkhé · <span data-en="Demo templates use fictional brands and data.">Las plantillas de demostración usan marcas y datos ficticios.</span></span><a href="../">abraham-src.github.io/arkhe</a></div></footer>
 <script>
-const LP=[['barberia','Barbería El Patrón','Barbería','Barbershop'],['dentista','Clínica Dental Sonríe','Consultorio dental','Dental clinic'],['estetica','Estética Bella Luna','Salón de belleza','Beauty salon'],['gimnasio','Power Gym','Gimnasio','Gym'],
- ['pasteleria','Pastelería Dulce Antojo','Pastelería','Bakery'],['taller','Taller Hermanos Ruiz','Taller mecánico','Auto repair'],['taqueria','Taquería El Trompo Dorado','Taquería','Taco restaurant'],['veterinaria','Veterinaria Huellitas','Veterinaria','Vet clinic']];
+const SOL=[['restaurante','#d9a066',['Restaurante','Restaurant'],['Página + sistema de pedidos','Website + ordering system'],['Menú digital, pedidos sin comisión y tablero de cocina.','Digital menu, commission-free orders and kitchen board.']],
+ ['gimnasio','#e0553d',['Gimnasio','Gym'],['Página + sistema de membresías','Website + membership system'],['Planes en línea, socios, renovaciones y afluencia.','Online plans, members, renewals and traffic.']],
+ ['clinica','#4fb3c9',['Clínica','Clinic'],['Página + agenda médica','Website + medical scheduling'],['Citas por especialista y recordatorios automáticos.','Booking by specialist and automatic reminders.']],
+ ['belleza','#c9a2e0',['Salón y spa','Salon & spa'],['Página + sistema de reservas','Website + booking system'],['Reservas por profesional y agenda del equipo.','Booking by stylist and team schedule.']],
+ ['automotriz','#f0b429',['Automotriz','Automotive'],['Página + órdenes de servicio','Website + service orders'],['Seguimiento en vivo y cotizaciones aprobadas en línea.','Live tracking and quotes approved online.']],
+ ['inmobiliaria','#6fa3d8',['Inmobiliaria','Real estate'],['Página + catálogo y CRM','Website + listings & CRM'],['Catálogo con filtros, visitas y prospectos.','Filterable listings, viewings and leads.']],
+ ['retail','#37a47c',['Retail','Retail'],['Página + punto de venta e inventario','Website + POS & inventory'],['Cada venta actualiza el inventario al instante.','Every sale updates inventory instantly.']],
+ ['servicios','#9aa7ff',['Empresa de servicios','Service company'],['Sitio corporativo + CRM','Corporate site + CRM'],['Formularios que califican prospectos y pipeline.','Forms that qualify leads, plus pipeline.']]];
 let L=new URLSearchParams(location.search).get('lang')||((navigator.language||'es').toLowerCase().startsWith('es')?'es':'en');
-const draw=()=>{document.getElementById('lp').innerHTML=LP.map(([d,n,es,en])=>`<a class="card" href="../demos/${d}/" target="_blank"><div class="im"><img src="img/${d}-m.jpg" alt="${n}"></div><div class="t"><b>${n}</b><small>${L==='en'?en+' · demo':es+' · demo'}</small></div></a>`).join('')};
+const ix=()=>L==='en'?1:0,sx=()=>L==='en'?'-en':'';
+function draw(){document.getElementById('sol').innerHTML=SOL.map(([k,c,a,b,d])=>`<a class="card rv in" style="--c:${c}" href="../soluciones/${k}/${L==='en'?'?lang=en':''}" target="_blank"><div class="im"><img src="img/sol-${k}-hero${sx()}.jpg" alt="${b[ix()]}"></div><div class="tx"><div><small>${a[ix()]}</small><h3>${b[ix()]}</h3><p>${d[ix()]}</p></div><span class="ar">→</span></div></a>`).join('');
+ document.querySelectorAll('[data-img]').forEach(i=>i.src='img/'+i.dataset.img+sx()+'.jpg')}
 document.querySelectorAll('[data-en]').forEach(e=>e.dataset.es=e.innerHTML);
-function set(l){L=l;document.documentElement.lang=l;document.querySelectorAll('[data-en]').forEach(e=>e.innerHTML=e.dataset[l]);document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));draw();document.querySelectorAll('[data-img-en]').forEach(i=>{i.dataset.imgEs=i.dataset.imgEs||i.getAttribute('src');i.src=l==='en'?i.dataset.imgEn:i.dataset.imgEs});
+function set(l){L=l;document.documentElement.lang=l;document.querySelectorAll('[data-en]').forEach(e=>e.innerHTML=e.dataset[l]);document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));draw();
  document.title=l==='en'?'Portfolio · Abraham Torres · Arkhé':'Portafolio · Abraham Torres · Arkhé';const u=new URL(location);u.searchParams.set('lang',l);history.replaceState(null,'',u)}
 document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>set(b.dataset.l));set(L);
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});document.querySelectorAll('.rv').forEach(e=>io.observe(e));
 </script>
 </body>
 </html>

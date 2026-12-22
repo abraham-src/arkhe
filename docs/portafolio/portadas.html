@@ -1,31 +1,40 @@
 <!doctype html><html lang="en"><meta charset="utf-8">
-<!-- Portadas de gigs (Fiverr 1280x769 / Upwork 1000x750). Uso: portadas.html?g=agenda|menu|landing&l=en|es -->
+<!-- Portadas de gigs (Fiverr 1280x769 / Upwork 1000x750). Uso: portadas.html?g=agenda|pedidos|sistema&l=en|es -->
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{width:100vw;height:100vh;overflow:hidden;font-family:"Inter Tight",sans-serif}
-.c{position:relative;width:100%;height:100%;background:radial-gradient(70% 90% at 85% 30%,#2f8f6c66,transparent 60%),linear-gradient(140deg,#0f1f1b 30%,#14332a);color:#f4f2ee;overflow:hidden;padding:6.2vh 5.5vw}
-.c:after{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff0a 1px,transparent 1px),linear-gradient(90deg,#ffffff0a 1px,transparent 1px);background-size:6vw 6vw;mask-image:radial-gradient(70% 70% at 30% 40%,#000,transparent)}
-.lg{display:flex;align-items:center;gap:1vw;font-size:2vw;letter-spacing:.3em;font-weight:600;position:relative;z-index:2}.lg svg{width:3vw;height:3vw}
-.tx{position:relative;z-index:2;width:56%;margin-top:6vh}
-.k{display:inline-block;background:#7fd1ae;color:#0f1f1b;font-weight:700;font-size:1.9vw;padding:.7vh 1.2vw;border-radius:2vw;letter-spacing:.02em}
-h1{font-size:6.4vw;line-height:.98;letter-spacing:-.045em;font-weight:600;margin-top:3vh}
-h1 em{font-style:normal;color:#7fd1ae}
-ul{list-style:none;margin-top:4vh;display:grid;gap:1.6vh}li{font-size:2.2vw;font-weight:500;display:flex;align-items:center;gap:1vw}li:before{content:"";width:2.2vw;height:2.2vw;border-radius:50%;background:#2f8f6c url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/70% no-repeat;flex:none}
-.ph{position:absolute;width:19vw;border-radius:3vw;background:#050b09;padding:.7vw;box-shadow:0 4vw 6vw -2vw #000d;z-index:3}
-.ph img{width:100%;display:block;border-radius:2.4vw}
-.p1{right:20vw;top:12vh;transform:rotate(-5deg)}.p2{right:3.5vw;top:5vh;transform:rotate(5deg)}
-.bd{position:absolute;right:4vw;bottom:5vh;z-index:4;background:#f4f2ee;color:#0f1f1b;border-radius:2vw;padding:1.2vh 1.6vw;font-weight:700;font-size:1.8vw;box-shadow:0 2vw 4vw -1vw #000a}
+html,body{width:100vw;height:100vh;overflow:hidden;font-family:"Inter Tight",sans-serif;background:#060809}
+.c{position:relative;width:100%;height:100%;color:#eef1ef;overflow:hidden;padding:6.4vh 5.2vw;background:radial-gradient(55% 80% at 90% 20%,rgba(var(--r),.35),transparent 65%),radial-gradient(50% 70% at 0% 100%,#2f8f6c33,transparent 70%),#060809}
+.c:after{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:5vw 5vw;mask-image:radial-gradient(70% 70% at 30% 40%,#000,transparent)}
+.lg{display:flex;align-items:center;gap:1vw;font-size:1.8vw;letter-spacing:.32em;font-weight:600;position:relative;z-index:2}.lg svg{width:2.6vw;height:2.6vw}
+.tx{position:relative;z-index:2;width:47%;margin-top:7vh}
+.k{display:inline-flex;align-items:center;gap:.8vw;color:var(--a);font-weight:700;font-size:1.55vw;letter-spacing:.22em}.k:before{content:"";width:2.4vw;height:2px;background:var(--a)}
+h1{font-size:5.6vw;line-height:.98;letter-spacing:-.05em;font-weight:600;margin-top:3vh}
+h1 em{font-style:normal;background:linear-gradient(100deg,#eef1ef,var(--a));-webkit-background-clip:text;background-clip:text;color:transparent}
+ul{list-style:none;margin-top:4.5vh;display:grid;gap:1.7vh}li{font-size:1.95vw;font-weight:500;display:flex;align-items:center;gap:1vw;color:#cfd6d2}li:before{content:"";width:1.9vw;height:1.9vw;border-radius:50%;background:var(--a) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%23060809' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/70% no-repeat;flex:none}
+.dk{position:absolute;right:-6vw;top:16vh;width:54vw;border-radius:1.4vw;border:1px solid #ffffff22;overflow:hidden;box-shadow:0 5vw 8vw -2vw #000;z-index:2;background:#0b0f11;transform:perspective(120vw) rotateY(-14deg) rotateX(4deg);transform-origin:left center}
+.dk .bar{height:2.6vh;background:#11171a;border-bottom:1px solid #ffffff14;display:flex;gap:.45vw;align-items:center;padding:0 1vw}.dk .bar i{width:.65vw;height:.65vw;border-radius:50%;background:#ffffff30}
+.dk img{width:100%;display:block}
+.ph{position:absolute;left:51vw;bottom:-8vh;width:15vw;border-radius:2.4vw;background:#000;padding:.55vw;border:1px solid #ffffff26;box-shadow:0 4vw 6vw -1vw #000;z-index:3;transform:rotate(-4deg)}
+.ph img{width:100%;display:block;border-radius:1.9vw}
+.bd{position:absolute;left:5.2vw;bottom:6vh;z-index:4;border:1px solid #ffffff2a;background:#ffffff0d;backdrop-filter:blur(8px);color:#eef1ef;border-radius:3vw;padding:1.3vh 1.6vw;font-weight:600;font-size:1.55vw;display:flex;align-items:center;gap:.8vw}.bd:before{content:"";width:.9vw;height:.9vw;border-radius:50%;background:#5fd3a0;box-shadow:0 0 1vw #5fd3a0}
 </style>
-<div class="c"><div class="lg"><svg viewBox="0 0 100 100"><path fill="currentColor" fill-rule="evenodd" d="M4 4h92v92H4zM35 96V54a15 15 0 0 1 30 0v42z"/></svg>ARKHÉ</div>
+<div class="c" id="c"><div class="lg"><svg viewBox="0 0 100 100"><path fill="currentColor" fill-rule="evenodd" d="M4 4h92v92H4zM35 96V54a15 15 0 0 1 30 0v42z"/></svg>ARKHÉ</div>
 <div class="tx"><span class="k" id="k"></span><h1 id="h"></h1><ul id="u"></ul></div>
-<div class="ph p1"><img id="i1"></div><div class="ph p2"><img id="i2"></div><div class="bd" id="b"></div></div>
+<div class="dk"><div class="bar"><i></i><i></i><i></i></div><img id="i1"></div><div class="ph"><img id="i2"></div><div class="bd" id="b"></div></div>
 <script>
-const q=new URLSearchParams(location.search),g=q.get('g')||'agenda',l=q.get('l')||'en';
-const D={agenda:{en:['BOOKING WEBSITE','Online <em>booking</em> for your business',['Bookings straight to WhatsApp','Business dashboard','English + Spanish'],'Live demo ✓'],es:['AGENDA EN LÍNEA','Tus clientes <em>agendan</em> solos',['Citas directo a WhatsApp','Panel del negocio','Español + inglés'],'Demo en vivo ✓'],img:['agenda-m2','agenda-m3']},
- menu:{en:['RESTAURANTS','Digital menu + <em>WhatsApp</em> orders',['Customers order by themselves','No delivery-app fees','QR ready'],'Live demo ✓'],es:['RESTAURANTES','Menú digital + pedidos por <em>WhatsApp</em>',['El cliente pide solo','Sin comisiones de apps','Listo para QR'],'Demo en vivo ✓'],img:['menu-m','menu-m2']},
- landing:{en:['LOCAL BUSINESS','Bilingual <em>landing page</em> that sells',['English + Spanish','WhatsApp button on every screen','Fast & mobile-first'],'8 industry demos ✓'],es:['NEGOCIOS LOCALES','Landing page que <em>vende</em>',['Rápida y para celular','Botón de WhatsApp siempre visible','Español + inglés'],'8 demos por giro ✓'],img:['barberia-m','taqueria-m']}}[g];
-const t=D[l],sfx=(l==='en'&&g==='agenda')?'-en':'';
+const q=new URLSearchParams(location.search),g=q.get('g')||'agenda',l=q.get('l')||'en',sx=l==='en'?'-en':'';
+const D={
+agenda:{a:'#4fb3c9',r:'79,179,201',p:'sol-clinica-p',m:'sol-clinica-m',
+ en:['BOOKING SYSTEM','Website + <em>online booking</em> system',['Clients book 24/7, fewer no-shows','Staff schedule & dashboard','Any service business · EN / ES'],'Live interactive demo'],
+ es:['SISTEMA DE CITAS','Página + <em>agenda en línea</em>',['Reservas 24/7 y menos inasistencias','Agenda del equipo y panel','Cualquier negocio de servicios · ES / EN'],'Demo interactiva en vivo']},
+pedidos:{a:'#d9a066',r:'217,160,102',p:'sol-restaurante-p',m:'sol-restaurante-m',
+ en:['ORDERING SYSTEM','Website + <em>ordering</em> system',['Digital menu or catalog','Commission-free orders','Live kitchen / order board'],'Live interactive demo'],
+ es:['SISTEMA DE PEDIDOS','Página + <em>sistema de pedidos</em>',['Menú o catálogo digital','Pedidos sin comisiones','Tablero de pedidos en vivo'],'Demo interactiva en vivo']},
+sistema:{a:'#9aa7ff',r:'154,167,255',p:'sol-retail-p',m:'sol-gimnasio-m',
+ en:['CUSTOM WEB SYSTEM','Website + <em>business system</em> for any industry',['Dashboards, inventory, CRM','Memberships, orders, leads','Built for your workflow'],'8 industry demos'],
+ es:['SISTEMA A LA MEDIDA','Página + <em>sistema</em> para cualquier industria',['Paneles, inventario y CRM','Membresías, pedidos y prospectos','Hecho a tu operación'],'8 demos por industria']}};
+const d=D[g],t=d[l];const c=document.getElementById('c');c.style.setProperty('--a',d.a);c.style.setProperty('--r',d.r);
 k.textContent=t[0];h.innerHTML=t[1];u.innerHTML=t[2].map(x=>`<li>${x}</li>`).join('');b.textContent=t[3];
-i1.src='img/'+D.img[0]+sfx+'.jpg';i2.src='img/'+D.img[1]+sfx+'.jpg';
-</script></html>
+i1.src=`img/${d.p}${sx}.jpg`;i2.src=`img/${d.m}${sx}.jpg`;document.documentElement.lang=l;
+</script>
