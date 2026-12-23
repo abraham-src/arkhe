@@ -18,9 +18,9 @@ document.getElementById('wa-form').addEventListener('submit', e => {
   e.preventDefault();
   const d = new FormData(e.target);
   const lines = [
-    'Hola Arkhé, me interesa un diagnóstico.',
+    'Hola Arkhé, vengo de su página y me interesa un diagnóstico.',
     `Nombre: ${d.get('nombre').trim()}`,
-    `Empresa: ${d.get('empresa').trim()}`,
+    `Negocio o empresa: ${d.get('empresa').trim()}`,
     `Me gustaría resolver: ${d.get('servicio')}`
   ];
   const det = d.get('detalle').trim();
@@ -33,7 +33,7 @@ document.getElementById('y').textContent = new Date().getFullYear();
 // Aparición al hacer scroll
 const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const targets = document.querySelectorAll(
-  '.sec .kicker, .sec h2, .sec .sub, .sec .muted, .split > div > .btn, .card, .demo, .checks li, .sector, .steps li, .form, .contact li'
+  '.sec .kicker, .sec h2, .sec .sub, .sec .muted, .split > div > .btn, .demo, .dcard, .aud > div, .also, .checks li, .steps li, .form, .contact li'
 );
 targets.forEach(el => {
   el.classList.add('reveal');
@@ -56,11 +56,3 @@ const nav = document.querySelector('.nav');
 const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 10);
 window.addEventListener('scroll', onScroll, { passive: true });
 onScroll();
-
-// Muestra IoT: la temperatura varía un poco, como un sensor real
-const temp = document.querySelector('.i-top b');
-if (temp && !reduce) {
-  setInterval(() => {
-    temp.textContent = (3.6 + Math.random() * 0.4).toFixed(1) + ' °C';
-  }, 2500);
-}
